@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ifeanyi Nwambeke | Developer Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <a href="#top" class="brand">IN.</a>
+        <nav aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#gallery">Photos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <p class="eyebrow">Backend &amp; Full-Stack Developer</p>
+            <h1>Nwambeke Ifeanyi Nwuzor</h1>
+            <p class="lead">
+                Building practical web applications, REST APIs, and responsive interfaces with JavaScript,
+                Node.js, Express.js, and MongoDB.
+            </p>
+            <div class="actions">
+                <a class="btn primary" href="#projects">View Projects</a>
+                <a class="btn" href="https://nwambekeifeanyi.netlify.app/" target="_blank"
+                    rel="noopener">Portfolio</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h2>About &amp; Stack</h2>
+            <p>
+                B.Sc. Computer Science graduate from Alex Ekwueme Federal University, Ndufu-Alike (2020–2024)
+                with hands-on experience across authentication, API integration, data modeling, and UI delivery.
+            </p>
+            <ul class="chips">
+                <li>JavaScript (ES6+)</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB &amp; Mongoose</li>
+                <li>REST APIs</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>Git &amp; Postman</li>
+            </ul>
+        </section>
+
+        <section id="experience" class="section">
+            <h2>Experience</h2>
+            <div class="grid two">
+                <article class="card">
+                    <h3>Software Developer — Tegralinks</h3>
+                    <p class="meta">April 2025 – May 2026</p>
+                    <p>Built and maintained Node.js/JavaScript applications, custom API endpoints, and third-party
+                        integrations.</p>
+                </article>
+                <article class="card">
+                    <h3>Full-Stack Web Developer — Goodisoft Technology</h3>
+                    <p class="meta">August 2023 – February 2024</p>
+                    <p>Delivered frontend interfaces, backend workflows, testing, and debugging for organizational
+                        needs.</p>
+                </article>
+                <article class="card">
+                    <h3>Publicity / Media Director — NCCF Ibadan North</h3>
+                    <p class="meta">August 2026 – Present</p>
+                    <p>Coordinate publicity, digital messaging, and audience engagement across platforms.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-head">
+                <h2>Selected Projects</h2>
+            </div>
+            <div class="grid two" id="project-list">
+                <article class="card project" data-category="security">
+                    <h3>Blockchain Certificate Verification System</h3>
+                    <p>SHA-256 hashing and validation workflows for tamper-evident credential checks.</p>
+                    <a href="https://certiguardonline.onrender.com" target="_blank" rel="noopener">Live Demo</a>
+                </article>
+                <article class="card project" data-category="security">
+                    <h3>God-Life Assembly (GLA) Portal</h3>
+                    <p>Role-gated onboarding, application status management, live filtering, and CSV exports.</p>
+                    <a href="https://glaabakaliki.onrender.com" target="_blank" rel="noopener">Live Demo</a>
+                </article>
+                <article class="card project" data-category="platforms">
+                    <h3>Trackify</h3>
+                    <p>Student financial management with budget thresholds, analytics, and alert reporting.</p>
+                    <a href="https://trackify-kmfy.onrender.com" target="_blank" rel="noopener">Live Demo</a>
+                </article>
+                <article class="card project" data-category="platforms">
+                    <h3>Cleverpart</h3>
+                    <p>Examination preparation platform focused on structured readiness tools.</p>
+                    <a href="https://cleverpart.com" target="_blank" rel="noopener">Visit Site</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <h2>My Photos</h2>
+            <div class="grid gallery">
+                <!-- Replace src/alt with your 5+ real photos of yourself and friends -->
+                <button class="photo-card" data-caption="Me — Portrait 1"><img src="./images/3.jpeg"
+                        alt="Ifeanyi portrait 1" /></button>
+                <button class="photo-card" data-caption="With friends — Hangout"><img src="./images/2.jpeg"
+                        alt="Ifeanyi with friends" /></button>
+                <button class="photo-card" data-caption="Campus &amp; tech moments"><img src="./images/4.jpeg"
+                        alt="Tech and campus moment" /></button>
+                <button class="photo-card" data-caption="Community &amp; media work"><img src="./images/1.jpeg"
+                        alt="Community outreach photo" /></button>
+                <button class="photo-card" data-caption="Workspace &amp; build session"><img src="./images/5.jpeg"
+                        alt="Developer workspace photo" /></button>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:nwambekeifeanyi@gmail.com">nwambekeifeanyi@gmail.com</a> • Phone: +234 703 989
+                1277</p>
+        </section>
+    </main>
+
+    <dialog id="lightbox">
+        <button id="close-lightbox" aria-label="Close preview">✕</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+    </dialog>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
